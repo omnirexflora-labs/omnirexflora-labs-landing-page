@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OmniRexflora Labs, infrastructure for AI agents</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="OmniRexflora Labs makes open-source infrastructure for AI agents. Its main work is OmniCoreAgent, a Python runtime with the building blocks for any kind of agent.">
+<meta name="theme-color" content="#f2f1ee">
+<link rel="canonical" href="https://omnirexfloralabs.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OmniRexflora Labs">
+<meta property="og:title" content="OmniRexflora Labs, infrastructure for AI agents">
+<meta property="og:description" content="The lab behind OmniCoreAgent, an open-source Python runtime with the building blocks for any kind of agent.">
+<meta property="og:url" content="https://omnirexfloralabs.com/">
+<meta property="og:image" content="https://omnirexfloralabs.com/link-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="What AI agents run on, beside a stack of labelled blocks">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/special-gothic-expanded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="top">
+  <a class="name" href="#main"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M0 17h24v7H0zM4 9h16v7H4z"/><path class="new" d="M4 1h9v7H4z"/></svg>OmniRexflora Labs</a>
+  <nav aria-label="Main">
+    <a href="https://docs-omnicoreagent.omnirexfloralabs.com/docs">Docs</a>
+    <a href="https://github.com/omnirexflora-labs">GitHub</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="title">
+    <h1 id="title">What AI agents run&nbsp;on</h1>
+
+    <div class="words">
+      <p class="lead">OmniRexflora Labs makes open-source infrastructure for AI agents. Its main work is OmniCoreAgent, a Python runtime with the building blocks for any kind of agent, from one inside a product to one that runs on its own.</p>
+      <p class="row">
+        <a class="button" href="https://docs-omnicoreagent.omnirexfloralabs.com/docs">Read the docs</a>
+        <a class="plain" href="https://github.com/omnirexflora-labs/omnicoreagent">See the code</a>
+      </p>
+    </div>
+
+    <fieldset class="pick">
+      <legend>Pick an agent to build</legend>
+      <label><input type="radio" name="agent" id="pick-product" checked><span>One inside a product</span></label>
+      <label><input type="radio" name="agent" id="pick-talks"><span>One people talk to</span></label>
+      <label><input type="radio" name="agent" id="pick-stays"><span>One that keeps running</span></label>
+      <label><input type="radio" name="agent" id="pick-job"><span>One for a single job</span></label>
+    </fieldset>
+
+    <div class="stage" aria-hidden="true">
+      <div class="b record">Full record<i></i></div>
+      <div class="b policies">Policies</div>
+      <div class="b tools">Tools</div>
+      <div class="b x runs">Durable runs</div>
+      <div class="b x memory">Memory</div>
+      <div class="b x budgets">Budgets</div>
+      <div class="b x sandbox">Sandbox</div>
+      <div class="b x wake">Wake-ups</div>
+      <div class="b x api">HTTP API</div>
+      <div class="b x team">Sub-agents</div>
+      <p class="key"><span class="k1">In all four</span><span class="k2">Added for this one</span><span class="k3">There if you need it</span></p>
+    </div>
+
+    <div class="about">
+      <div class="for-stays"><h2>A persistent agent</h2><p>It has a standing job and wakes up by itself to do it. Connect a database, and after a crash it carries on from the last saved step.</p></div>
+      <div class="for-product"><h2>A vertical AI application</h2><p>A product for one field, with its own tools and rules. Your app calls the agent over HTTP, and sub-agents can take parts of the work.</p></div>
+      <div class="for-talks"><h2>An assistant</h2><p>It remembers the conversation. When your rules say a person has to agree first, it stops and waits for the answer.</p></div>
+      <div class="for-job"><h2>A job in a terminal or in CI</h2><p>It gets one instruction, works in a sandbox and inside a budget, saves the record of every step and exits.</p></div>
+    </div>
+  </section>
+
+  <section class="blue" aria-labelledby="oca">
+    <h2 id="oca">OmniCoreAgent</h2>
+    <div class="cols">
+      <div>
+        <p class="lead">You write the agent and its tools. OmniCoreAgent runs it. It checks each tool call against your rules, asks a person when you want it to, pauses when the budget runs out, and can pick the work up again after a crash.</p>
+      </div>
+      <div>
+        <p>It works across model providers and takes Python functions and MCP servers as tools. It’s free to use under the MIT license. It has more than 250 stars on GitHub, and other developers’ work has been merged into it.</p>
+        <div class="install"><code>pip install <span>omnicoreagent</span></code><button type="button" id="copy" hidden>Copy</button></div>
+        <p class="row">
+          <a class="plain" href="https://docs-omnicoreagent.omnirexfloralabs.com/docs/getting-started/quickstart">Quickstart</a>
+          <a class="plain" href="https://github.com/omnirexflora-labs/omnicoreagent">GitHub</a>
+          <a class="plain" href="https://pypi.org/project/omnicoreagent/">PyPI</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="broke" aria-labelledby="broke">
+    <div class="cols">
+      <h2 id="broke">Broken on purpose</h2>
+      <p class="lead">Getting an agent to work once is easy. Keeping it going is the hard part. So the lab kills its own servers, takes the database away in the middle of a job and sends in a hundred users at once, then publishes what broke.</p>
+    </div>
+    <div class="wire" id="wire" role="img" aria-label="A row of finished steps, a crash, then the rest of the steps done by a new process.">
+      <b></b><b></b><b></b><b></b>
+      <span class="boom"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M30 2 35 19 50 9 43 25 59 30 43 35 50 51 35 41 30 58 25 41 10 51 17 35 1 30 17 25 10 9 25 19Z"/></svg><em class="w2">kill -9</em></span>
+      <b class="n"></b><b class="n"></b><b class="n"></b><b class="n"></b><b class="n"></b>
+      <em class="w1">Finished steps stay finished</em><em class="w3">A new process carries on</em>
+    </div>
+    <div class="cols proof">
+      <p>One test kills a running process right after a step that can’t be undone, then a new process takes over. It either finishes the job or stops to ask a person. Each case was run 30 times, and the step happened once every time. <a href="https://github.com/omnirexflora-labs/omnicoreagent/blob/main/benchmarks/crash_after_approval.py">Run the test yourself</a>, no API key needed.</p>
+      <p>What went wrong along the way is in <a href="https://github.com/omnirexflora-labs/omnicoreagent/blob/main/engineering/validation/production-proving.md">a public log of more than 60 findings</a>. Most have the fix next to them.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="black" id="contact">
+  <div class="cols">
+    <div>
+      <h2>Who’s behind it</h2>
+      <p>Abiola Adeshina, an AI agent infrastructure engineer in Nigeria, founded the lab and started OmniCoreAgent in March 2025. Abiola designed the runtime, built most of it and maintains it.</p>
+      <p class="row"><a class="plain" href="https://abiorh.com">Abiola’s own site</a></p>
+    </div>
+    <div>
+      <h2>Write to the lab</h2>
+      <p>Using OmniCoreAgent, or stuck on something? Send an email, or open an issue on GitHub.</p>
+      <p class="row"><a class="plain" href="mailto:contact@omnirexfloralabs.com">contact@omnirexfloralabs.com</a><a class="plain" href="https://github.com/omnirexflora-labs/omnicoreagent/issues">Open an issue</a></p>
+    </div>
+  </div>
+</footer>
+<script src="page.js"></script>
+</body>
+</html>
